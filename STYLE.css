@@ -1,0 +1,63 @@
+h1{
+    background-color: rgb(168, 157, 239);
+    color: black;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid red;
+}
+span{
+    color: rgb(255, 0, 0);
+}
+h2{
+    color: green;
+}
+.one{
+    background-color: yellow;
+    color: black;
+    text-align: center;
+}
+.two{
+    background-color: yellow;
+    color: black;
+    text-align: center;
+}
+.three{ 
+    width: 1020px;
+    margin: auto;
+}
+.four{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+table, th, td{
+    border: 2px solid white;
+    border-collapse: collapse;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+   
+    width: 1000px;
+ }
+ .zzz{
+    background-color: blue;
+    text-align: center;
+    color: antiquewhite;
+    
+ }
+ .lklk{
+    background-color: green;
+    text-align: center;
+    color: aliceblue;
+
+ }
+ .mmm{
+   background-color: red;
+   color: aliceblue;
+ }
+ .hhhh{
+   background-color: black;
+   color: aliceblue;
+ }
+
